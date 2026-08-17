@@ -1,0 +1,131 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin:0;
+}
+button{
+    border: 0;
+    padding:7px;
+    background-color: rgb(181, 177, 177);
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+}
+#mainHeader .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    margin: 0%;
+}
+nav ul li{
+    display:inline-block;
+    padding: 0 30px;   
+}
+a{
+    color:white;
+     text-decoration: none;
+}
+.first{
+    background-image: url(../assists/images/pho1.jpg);
+    background-repeat: no-repeat; 
+    background-size: cover;
+    color:white;
+    height:85vh;
+    width:100vw;
+    text-align: center;
+    padding-top: 200px;
+}
+#history{
+    display:flex;
+}
+.content{
+    background-color:rgb(55, 53, 53);
+     color:white;
+    text-align: center;
+    padding-top: 100px;
+}
+.content p{
+    margin:20px;
+    text-indent: 50px;
+    line-height: 30px;
+    font-size: 25px;
+}
+#servess {
+    display: flex;
+}
+.Location{
+    text-align: center;
+
+}
+.Meals{
+    text-align: center;
+}
+#mainfooter p{
+    background-color: rgb(74, 72, 72);
+    color:white;
+    text-align: center;
+    padding:30px;
+    margin: 0;
+
+}
+.about{
+    display: flex;
+    padding:40px 80px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#g {
+    background-image: url(../assists/images/hotel.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+     height:85vh;
+    width:100vw;
+    padding-top: 100px;
+
+}
+.girl1{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(216, 155, 69);
+    width:70vw;
+    align-items: center;
+    text-align: center;
+
+}
+.girl2{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(216, 155, 69);
+    width:70vw;
+    align-items: center;
+}
+#page3{
+    margin-left:150px;
+    margin-bottom: 30px;
+}
+.r{
+    line-height: 27px;;
+}
+.h{
+    line-height: 27px;;
+}
+.m{
+    line-height: 27px;;
+}
+#p3{
+    display: flex;
+    background-color: rgb(44, 43, 43);
+    color:white;
+    padding-left:25%;
+}
+
+
+
+
